@@ -34,7 +34,7 @@ Voici ce que j’utilise le plus souvent :
 ---
 
 ## 🔗 Me retrouver
-- GitHub : https://github.com/TON_PSEUDO_GITHUB  
+- GitHub : https://github.com/JuniorAlaprod
 
 ---
 
